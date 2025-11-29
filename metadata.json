@@ -1,0 +1,7 @@
+{
+  "name": "ChristyJoe",
+  "description": "An AI-powered chatbot using Gemini 3 Pro to answer questions based on your files, with voice interaction and soothing TTS responses.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
